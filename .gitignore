@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Website
+node_modules/
+dist/
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+
+# Dataset and model files
+datasets/
+*.pt
+*.pth
+*.npz
+
+# Mac files
+.DS_Store
